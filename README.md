@@ -36,15 +36,15 @@
 
 | Integrations | Bootstrapper Settings |
 | :---: | :---: |
-| ![Integrations](images/wrcs/integrations.png) | ![Bootstrapper](bootstrapper.png) |
+| ![Integrations](images/wrcs/integrations.png) | ![Bootstrapper](images/wrcs/bootstrapper.png) |
 
 | Engine Settings | Mods & Presets |
 | :---: | :---: |
-| ![Engine Settings](images/wrcs/engine.png) | ![Mods](mods.png) |
+| ![Engine Settings](images/wrcs/engine.png) | ![Mods](images/wrcs/mods.png) |
 
 | Appearance | Shortcuts |
 | :---: | :---: |
-| ![Appearance](images/wrcs/appearance.png) | ![Shortcuts](shortcuts.png) |
+| ![Appearance](images/wrcs/appearance.png) | ![Shortcuts](images/wrcs/shortcuts.png) |
 
 ---
 
